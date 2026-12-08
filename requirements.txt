@@ -1,0 +1,7 @@
+solders>=0.27
+numpy>=2.0
+customtkinter>=5.2
+# Only needed to (re)compile the GPU kernel from source; the built exe ships a precompiled kernel.
+nvidia-cuda-nvrtc-cu12>=12.4
+# Only needed to build the exe (python build.py)
+pyinstaller>=6.0

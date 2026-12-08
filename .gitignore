@@ -1,0 +1,11 @@
+# build output
+build/
+dist/
+*.spec
+vanity_kernel_*.ptx
+__pycache__/
+*.pyc
+
+# local only
+backup_v1/
+*.log

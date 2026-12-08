@@ -1,0 +1,2 @@
+# keep the kernel byte-identical on every platform (its hash names the compiled PTX)
+*.cu text eol=lf
